@@ -1,0 +1,7 @@
+.build/
+.swiftpm/
+Packages/
+Sources/Client/Generated/*
+.vscode/
+.DS_Store
+*.swp

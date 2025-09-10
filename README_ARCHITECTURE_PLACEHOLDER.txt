@@ -1,0 +1,1 @@
+Architecture diagram placeholder. See docs/architecture.md

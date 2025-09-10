@@ -1,0 +1,17 @@
+query GetUser($id: ID!) {
+  user(id: $id) {
+    id
+    name
+    posts {
+      id
+      title
+    }
+  }
+}
+
+mutation CreateUser($name: String!) {
+  createUser(name: $name) {
+    id
+    name
+  }
+}

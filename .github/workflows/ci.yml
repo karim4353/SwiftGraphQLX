@@ -1,0 +1,17 @@
+# name: CI
+# on: [push, pull_request]
+# jobs:
+#   build:
+#     runs-on: ${{ matrix.os }}
+#     strategy:
+#       matrix:
+#         os: [macos-latest, ubuntu-latest]
+#     steps:
+#       - uses: actions/checkout@v4
+#       - name: Install Swift
+#         run: |
+#           echo "Using system Swift"
+#       - name: Build
+#         run: swift build --configuration release
+#       - name: Test
+#         run: swift test --parallel
